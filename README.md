@@ -90,3 +90,9 @@ k6 run tests/autenticacao/login.test.js \
 ```
 
 Após a execução, o relatório estará salvo como `html-report.html`.
+
+---
+
+## 🙏 Créditos
+
+Baseado no projeto de [juliodelimas](https://github.com/juliodelimas/banco-api-performance)
