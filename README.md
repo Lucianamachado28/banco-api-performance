@@ -2,7 +2,7 @@
 
 Repositório com testes de performance automatizados desenvolvidos com a ferramenta [Grafana K6](https://k6.io/) e escritos em JavaScript, voltados para a API do sistema bancário.
 
-🔗 Repositório: [github.com/juliodelimas/banco-api-performance](https://github.com/juliodelimas/banco-api-performance)
+🔗 Repositório: [github.com/Lucianamachado28/banco-api-performance](https://github.com/Lucianamachado28/banco-api-performance)
 
 ---
 
@@ -50,7 +50,7 @@ banco-api-performance/
 ### 1. Clone o Repositório
 
 ```bash
-git clone https://github.com/juliodelimas/banco-api-performance.git
+git clone https://github.com/Lucianamachado28/banco-api-performance.git
 cd banco-api-performance
 ```
 
